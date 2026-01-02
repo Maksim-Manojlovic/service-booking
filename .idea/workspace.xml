@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="241e4e2f-745c-4ba2-9112-d9f6d7bc6181" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="37QyRkTrADwQauSfJFc6zNA4vz2" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.AuthIntegrationTest.executor": "Run",
+    "JUnit.BookingConcurrencyTest.executor": "Run",
+    "JUnit.ServiceBookingApiApplicationTests.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.ServiceBookingApiApplication.executor": "Coverage",
+    "kotlin-language-version-configured": "true",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Korisnik\IdeaProjects\service-booking-api\src\main\java\com\maksim\servicebookingapi\api\auth\" />
+      <recent name="C:\Users\Korisnik\IdeaProjects\service-booking-api\src\main\java\com\maksim\servicebookingapi\common" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="com.maksim.servicebookingapi" />
+      <recent name="com.maksim.servicebookingapi.api.booking" />
+      <recent name="com.maksim.servicebookingapi.api.availability" />
+      <recent name="com.maksim.servicebookingapi.api.service" />
+      <recent name="com.maksim.servicebookingapi.api.provider" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.ServiceBookingApiApplication">
+    <configuration name="AuthIntegrationTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="service-booking-api" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.maksim.servicebookingapi.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.maksim.servicebookingapi" />
+      <option name="MAIN_CLASS_NAME" value="com.maksim.servicebookingapi.AuthIntegrationTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="BookingConcurrencyTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="service-booking-api" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.maksim.servicebookingapi.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.maksim.servicebookingapi" />
+      <option name="MAIN_CLASS_NAME" value="com.maksim.servicebookingapi.BookingConcurrencyTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ServiceBookingApiApplicationTests" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="service-booking-api" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.maksim.servicebookingapi.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.maksim.servicebookingapi" />
+      <option name="MAIN_CLASS_NAME" value="com.maksim.servicebookingapi.ServiceBookingApiApplicationTests" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ServiceBookingApiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="service-booking-api" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.maksim.servicebookingapi.ServiceBookingApiApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.AuthIntegrationTest" />
+        <item itemvalue="JUnit.BookingConcurrencyTest" />
+        <item itemvalue="JUnit.ServiceBookingApiApplicationTests" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-26cb7f24e5b0-intellij.indexing.shared.core-IU-253.29346.138" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.29346.138" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="241e4e2f-745c-4ba2-9112-d9f6d7bc6181" name="Changes" comment="" />
+      <created>1766849585247</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1766849585247</updated>
+      <workItem from="1766849587717" duration="259000" />
+      <workItem from="1766850344948" duration="6987000" />
+      <workItem from="1766917428958" duration="6222000" />
+      <workItem from="1766931998312" duration="9561000" />
+      <workItem from="1767001803864" duration="4595000" />
+      <workItem from="1767009330173" duration="2268000" />
+      <workItem from="1767350908827" duration="6094000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

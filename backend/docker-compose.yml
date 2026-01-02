@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: booking_postgres
+    environment:
+      POSTGRES_DB: bookingdb
+      POSTGRES_USER: booking
+      POSTGRES_PASSWORD: booking
+    ports:
+      - "5432:5432"
